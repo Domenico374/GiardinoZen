@@ -2,7 +2,9 @@
 
 Un piccolo giardino zen da tenere in tasca: sabbia da rastrellare, pietre da spostare, una campana, il respiro.
 
-Basta aprire `index.html` in un browser: è un unico file, senza installazioni e senza connessione.
+Online: **https://giardino-zen.vercel.app**
+
+Oppure basta aprire `index.html` in un browser: è un unico file, senza installazioni e senza connessione.
 
 ## Cosa c'è
 
